@@ -1,0 +1,51 @@
+{
+  "name": "@qiyanyan2037-web/map-tools",
+  "version": "1.0.0",
+  "description": "腾讯位置服务地图工具：搜商家（可多商家横向对比）、地址坐标互转、路线规划、距离矩阵、天气。",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "qiyanyan2037-web",
+  "keywords": [
+    "aurabot",
+    "aurabot-plugin",
+    "map",
+    "tencent",
+    "location"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qiyanyan2037-web/map-tools.git"
+  },
+  "homepage": "https://github.com/qiyanyan2037-web/map-tools#readme",
+  "bugs": {
+    "url": "https://github.com/qiyanyan2037-web/map-tools/issues"
+  },
+  "main": "lib/index.js",
+  "aurabot": {
+    "displayName": "地图工具",
+    "category": "tool",
+    "capabilities": [
+      "network",
+      "plugin-config"
+    ],
+    "minPluginVersion": "2.0.0-beta.26",
+    "api": 3,
+    "platforms": [
+      "*"
+    ],
+    "reloadOnConfig": true
+  },
+  "scripts": {
+    "postinstall": "aurabot-build-sdk",
+    "build": "aurabot-build-sdk && node build.mjs",
+    "check": "aurabot-build-sdk && tsc -p tsconfig.json --noEmit",
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "devDependencies": {
+    "@aurabot/plugin-api": "github:aureth-labs/dsh-aurabot-qq-v2#plugin-api-latest",
+    "@types/node": "^22.20.5",
+    "typescript": "^5.6.3"
+  },
+  "packageManager": "pnpm@11.1.2"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "aurabot-map-plugins",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AuraBot 插件仓库：map-tools 腾讯地图工具集",
+  "license": "MIT",
+  "scripts": {
+    "check": "pnpm -r run check",
+    "test": "pnpm -r run test",
+    "build": "pnpm -r run build"
+  },
+  "packageManager": "pnpm@11.1.2"
+}
