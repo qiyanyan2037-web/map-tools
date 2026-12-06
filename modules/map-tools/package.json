@@ -1,6 +1,6 @@
 {
   "name": "@qiyanyan2037-web/map-tools",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "腾讯位置服务地图工具：搜商家（可多商家横向对比）、地址坐标互转、路线规划、距离矩阵、天气。",
   "type": "module",
   "private": true,
