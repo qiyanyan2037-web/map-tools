@@ -1,10 +1,10 @@
 {
   "@qiyanyan2037-web/map-tools": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "artifact": {
-      "url": "https://github.com/qiyanyan2037-web/map-tools/releases/download/v1.0.0/map-tools-1.0.0.zip",
-      "sha256": "b0daec1a5f88a8e991378cc36afd9ac45b2202c23014460e4a5a291004fc6c0b",
-      "size": 25189
+      "url": "https://github.com/qiyanyan2037-web/map-tools/releases/download/v1.0.1/map-tools-1.0.1.zip",
+      "sha256": "f17627fd15c63a4e508296f0bb91a78e6c1e19fc181d33c141f94769ee41eaba",
+      "size": 24750
     }
   }
 }
